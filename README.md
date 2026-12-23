@@ -29,12 +29,10 @@ I'm a computing undergraduate developing my skills through practical software pr
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jalina-1&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&title_color=60A5FA&icon_color=60A5FA&bg_color=0D1117" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jalina-1&layout=compact&hide_border=true&theme=github_dark&title_color=60A5FA&bg_color=0D1117" alt="Languages used in public repositories" />
+<img width="70%" src="https://github-readme-stats.vercel.app/api?username=jalina-1&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&title_color=60A5FA&icon_color=60A5FA&bg_color=0D1117" alt="GitHub statistics" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jalina-1&bg_color=0D1117&color=60A5FA&line=3B82F6&point=BFDBFE&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
-[View my GitHub activity](https://github.com/jalina-1#contribution-activity) · [Browse public repositories](https://github.com/jalina-1?tab=repositories)
+[Contribution history](https://github.com/jalina-1#contribution-activity) · [Browse public repositories](https://github.com/jalina-1?tab=repositories)
 
 </div>
 
